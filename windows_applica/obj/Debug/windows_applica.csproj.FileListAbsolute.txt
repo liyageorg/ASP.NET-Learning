@@ -1,0 +1,13 @@
+D:\LUMINAR\ASP.NET\windows_applica\bin\Debug\windows_applica.exe.config
+D:\LUMINAR\ASP.NET\windows_applica\bin\Debug\windows_applica.exe
+D:\LUMINAR\ASP.NET\windows_applica\bin\Debug\windows_applica.pdb
+D:\LUMINAR\ASP.NET\windows_applica\obj\Debug\windows_applica.csproj.AssemblyReference.cache
+D:\LUMINAR\ASP.NET\windows_applica\obj\Debug\windows_applica.Form1.resources
+D:\LUMINAR\ASP.NET\windows_applica\obj\Debug\windows_applica.Form2.resources
+D:\LUMINAR\ASP.NET\windows_applica\obj\Debug\windows_applica.Properties.Resources.resources
+D:\LUMINAR\ASP.NET\windows_applica\obj\Debug\windows_applica.csproj.GenerateResource.cache
+D:\LUMINAR\ASP.NET\windows_applica\obj\Debug\windows_applica.csproj.CoreCompileInputs.cache
+D:\LUMINAR\ASP.NET\windows_applica\obj\Debug\windows_applica.exe
+D:\LUMINAR\ASP.NET\windows_applica\obj\Debug\windows_applica.pdb
+D:\LUMINAR\ASP.NET\windows_applica\obj\Debug\windows_applica.home.resources
+D:\LUMINAR\ASP.NET\windows_applica\obj\Debug\windows_applica.login.resources

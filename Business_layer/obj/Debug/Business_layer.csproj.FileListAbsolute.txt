@@ -1,0 +1,9 @@
+D:\LUMINAR\ASP.NET\Business_layer\bin\Debug\Business_layer.dll
+D:\LUMINAR\ASP.NET\Business_layer\bin\Debug\Business_layer.pdb
+D:\LUMINAR\ASP.NET\Business_layer\bin\Debug\datalink_layer.dll
+D:\LUMINAR\ASP.NET\Business_layer\bin\Debug\datalink_layer.pdb
+D:\LUMINAR\ASP.NET\Business_layer\obj\Debug\Business_layer.csproj.AssemblyReference.cache
+D:\LUMINAR\ASP.NET\Business_layer\obj\Debug\Business_layer.csproj.CoreCompileInputs.cache
+D:\LUMINAR\ASP.NET\Business_layer\obj\Debug\Business_layer.csproj.CopyComplete
+D:\LUMINAR\ASP.NET\Business_layer\obj\Debug\Business_layer.dll
+D:\LUMINAR\ASP.NET\Business_layer\obj\Debug\Business_layer.pdb
